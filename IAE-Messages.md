@@ -8,7 +8,7 @@
 * the matrix have different row lengths
 * character 'c' at index (i, j) must be ., *, or #
 * token at index i is empty
-* operation "i + i" causes an integer overflow
+* operation i + i causes an integer overflow
 * token 'c' must be an integer, +, -, *, or /
 * list is empty
 * range is invalid
