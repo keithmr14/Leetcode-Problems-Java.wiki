@@ -1,27 +1,27 @@
-| Exception Messages                                                | Exception Type | Occurrence |
-|-------------------------------------------------------------------|----------------|------------|
-| character 'c' must be an english letter                           |                |            |
-| right shift i must be positive_ rotatelist                        |                |            |
-| integer i must be between (but excluding) 0 and Integer.MAX_VALUE |                |            |
-| the matrix is null                                                |                |            |
-| the top row has no characters                                     |                |            |
-| the matrix have different row lengths                             |                |            |
-| character 'c' at index (i, j) must be ., *, or #                  |                |            |
-| operator at index i does not have enough operands to work with    | IllegalState   | 150        |
-| exception from  i + i due to e.getMessage()                       | Arithmetic     | 150        |
-| token 'c' must be an integer, +, -, *, or /                       | NumberFormat   | 150        |
-| list is empty                                                     |                |            |
-| range is invalid                                                  |                |            |
-| left node not found                                               |                |            |
-| right node not found                                              |                |            |
-| n of i must be between 1 and list length                          |                |            |
-| character 'c' must be a lowecase english letter, *, #, or %       |                |            |
-| both arrays must be equal length                                  |                |            |
-| integer i in array 1 must be between 1 to n (arrays' length)      |                |            |
-| integer i appears twice in array 1, invalid as permutation        |                |            |
-| both arrays must be non-increasing                                |                |            |
-| integer i must be greater than 0 and less than 4000               |                |            |
-| mass i must be greater or equal to 1                              |                |            |
-| hour i must be between 1 and 12                                   |                |            |
-| minute i must be between 0 and 59                                 |                |            |
-| color id i must be 0, 1, or 2                                     |                |            |
+| Exception Messages                                                | Exception Type | Leetcode ID |
+|-------------------------------------------------------------------|----------------|-------------|
+| character 'c' must be an english letter                           |                |             |
+| right shift i must be positive_ rotatelist                        |                |             | 
+| integer i must be between (but excluding) 0 and Integer.MAX_VALUE |                |             |
+| the matrix is null                                                |                |             |
+| the top row has no characters                                     |                |             |
+| the matrix have different row lengths                             |                |             |
+| character 'c' at index (i, j) must be ., *, or #                  |                |             |
+| operator at index i does not have enough operands to work with    | IllegalState   | 150         |
+| exception from  i + i due to e.getMessage()                       | Arithmetic     | 150         |
+| token 'c' must be an integer, +, -, *, or /                       | NumberFormat   | 150         |
+| list is empty                                                     |                |             |
+| range is invalid                                                  |                |             |
+| left node not found                                               |                |             |
+| right node not found                                              |                |             |
+| n of i must be between 1 and list length                          |                |             |
+| character 'c' must be a lowecase english letter, *, #, or %       |                |             |
+| both arrays must be equal length                                  |                |             |
+| integer i in array 1 must be between 1 to n (arrays' length)      |                |             |
+| integer i appears twice in array 1, invalid as permutation        |                |             |
+| both arrays must be non-increasing                                |                |             |
+| integer i must be greater than 0 and less than 4000               |                |             |
+| mass i must be greater or equal to 1                              |                |             |
+| hour i must be between 1 and 12                                   |                |             |
+| minute i must be between 0 and 59                                 |                |             |
+| color id i must be 0, 1, or 2                                     |                |             |
