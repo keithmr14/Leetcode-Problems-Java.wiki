@@ -7,8 +7,8 @@
 * the top row has no characters
 * the matrix have different row lengths
 * character 'c' at index (i, j) must be ., *, or #
-* token at index i is empty
-* operation i + i causes an integer overflow
+* operator at index i does not have enough operands to work with
+* exception from  i + i due to e.getMessage()
 * token 'c' must be an integer, +, -, *, or /
 * list is empty
 * range is invalid
