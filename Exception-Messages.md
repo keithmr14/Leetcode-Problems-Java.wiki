@@ -21,7 +21,7 @@
 | integer i appears twice in array 1, invalid as permutation        |                 |             |
 | both arrays must be non-increasing                                |                 |             |
 | integer i must be greater than 0 and less than 4000               |                 |             |
-| mass i must be greater or equal to 1                              |                 |             |
+| mass i must be greater or equal to 1                              | IllegalArgument | 2126        |
 | hour i must be between 1 and 12                                   | IllegalArgument | 1344        |
 | minute i must be between 0 and 59                                 | IllegalArgument | 1344        |
-| color id i must be 0, 1, or 2                                     |                 |             |
+| color id i must be 0, 1, or 2                                     | IllegalArgument | 75          |
