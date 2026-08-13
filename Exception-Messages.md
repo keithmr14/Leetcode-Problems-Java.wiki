@@ -20,7 +20,7 @@
 | array cannot be empty                                             | IllegalArgument | 2657        |
 | integer i in array 1 must be between 1 and n (array's length)     | IllegalArgument | 2657        |
 | integer i appears twice in array 1, invalid as permutation        | IllegalArgument | 2657        |
-| both arrays must be non-increasing                                |                 |             |
+| both arrays must be non-increasing                                | IllegalArgument | 1855        |
 | integer i must be greater than 0 and less than 4000               | IllegalArgument | 12          |
 | mass i must be greater or equal to 1                              | IllegalArgument | 2126        |
 | hour i must be between 1 and 12                                   | IllegalArgument | 1344        |
