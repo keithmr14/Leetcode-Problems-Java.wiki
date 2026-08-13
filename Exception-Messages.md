@@ -15,7 +15,7 @@
 | left node not found                                               |                 |             |
 | right node not found                                              |                 |             |
 | n of i must be between 1 and list length                          |                 |             |
-| character 'c' must be a lowecase english letter, *, #, or %       |                 |             |
+| character 'c' must be a lowercase english letter, *, #, or %      | IllegalArgument | 3612        |
 | both arrays must be equal length                                  | IllegalArgument | 2657        |
 | array cannot be empty                                             | IllegalArgument | 2657        |
 | integer i in array 1 must be between 1 and n (array's length)     | IllegalArgument | 2657        |
