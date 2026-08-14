@@ -3,8 +3,8 @@
 | character 'c' must be an english letter                           |                 |             |
 | right shift i must be positive_ rotatelist                        |                 |             | 
 | integer i must be between (but excluding) 0 and Integer.MAX_VALUE |                 |             |
-| the matrix is null                                                |                 |             |
-| the top row has no characters                                     |                 |             |
+| matrix mustn't be empty                                           | IllegalArgument | 1861        |
+| matrix row mustn't be empty                                       | IllegalArgument | 1861        |
 | matrix must have the same row lengths                             | IllegalArgument | 1861        |
 | character 'c' at index (i, j) must be ., *, or #                  | IllegalArgument | 1861        |
 | operator at index i doesn't have enough operands to work with     | IllegalState    | 150         |
