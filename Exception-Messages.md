@@ -5,8 +5,8 @@
 | integer i must be between (but excluding) 0 and Integer.MAX_VALUE |                 |             |
 | the matrix is null                                                |                 |             |
 | the top row has no characters                                     |                 |             |
-| the matrix have different row lengths                             |                 |             |
-| character 'c' at index (i, j) must be ., *, or #                  |                 |             |
+| the matrix have different row lengths                             | IllegalArgument | 1861        |
+| character 'c' at index (i, j) must be ., *, or #                  | IllegalArgument | 1861        |
 | operator at index i does not have enough operands to work with    | IllegalState    | 150         |
 | exception from  i + i due to e.getMessage()                       | Arithmetic      | 150         |
 | token 'c' must be an integer, +, -, *, or /                       | NumberFormat    | 150         |
