@@ -7,7 +7,7 @@
 | the top row has no characters                                     |                 |             |
 | the matrix have different row lengths                             | IllegalArgument | 1861        |
 | character 'c' at index (i, j) must be ., *, or #                  | IllegalArgument | 1861        |
-| operator at index i does not have enough operands to work with    | IllegalState    | 150         |
+| operator at index i doesn't have enough operands to work with     | IllegalState    | 150         |
 | exception from  i + i due to e.getMessage()                       | Arithmetic      | 150         |
 | token 'c' must be an integer, +, -, *, or /                       | NumberFormat    | 150         |
 | list is empty                                                     |                 |             |
