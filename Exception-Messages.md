@@ -2,7 +2,7 @@
 |-------------------------------------------------------------------|-----------------|-------------|
 | character 'c' must be an english letter                           |                 |             |
 | right shift i must be positive_ rotatelist                        |                 |             | 
-| integer i must be between (but excluding) 0 and Integer.MAX_VALUE |                 |             |
+| n of i must be between 1 and Integer.MAX_VALUE - 1                | IllegalArgument | 788         |
 | matrix mustn't be empty                                           | IllegalArgument | 1861        |
 | matrix row mustn't be empty                                       | IllegalArgument | 1861        |
 | matrix must have the same row lengths                             | IllegalArgument | 1861        |
