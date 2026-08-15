@@ -3,9 +3,9 @@
 | character 'c' must be an english letter                           | IllegalArgument | 3121        |
 | right shift i must be greater than or equal to 0                  | IllegalArgument | 61          | 
 | n of i must be between 1 and Integer.MAX_VALUE - 1                | IllegalArgument | 788         |
-| matrix mustn't be empty                                           | IllegalArgument | 1861        |
-| matrix row mustn't be empty                                       | IllegalArgument | 1861        |
-| matrix must have the same row lengths                             | IllegalArgument | 1861        |
+| matrix mustn't be empty                                           | IllegalArgument | 1861, 73    |
+| matrix row mustn't be empty                                       | IllegalArgument | 1861, 73    |
+| matrix must have the same row lengths                             | IllegalArgument | 1861, 73    |
 | character 'c' at index (i, j) must be ., *, or #                  | IllegalArgument | 1861        |
 | operator at index i doesn't have enough operands to work with     | IllegalState    | 150         |
 | exception from  i + i due to e.getMessage()                       | Arithmetic      | 150         |
