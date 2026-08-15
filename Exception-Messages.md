@@ -1,7 +1,7 @@
 | Exception Messages                                                | Exception Type  | Leetcode ID |
 |-------------------------------------------------------------------|-----------------|-------------|
 | character 'c' must be an english letter                           |                 |             |
-| right shift i must be positive_ rotatelist                        |                 |             | 
+| right shift i must be greater than or equal to 0                  | IllegalArgument | 61          | 
 | n of i must be between 1 and Integer.MAX_VALUE - 1                | IllegalArgument | 788         |
 | matrix mustn't be empty                                           | IllegalArgument | 1861        |
 | matrix row mustn't be empty                                       | IllegalArgument | 1861        |
