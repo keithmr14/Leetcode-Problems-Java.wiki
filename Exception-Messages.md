@@ -27,4 +27,5 @@
 | hour i must be between 1 and 12                                   | IllegalArgument | 1344        |
 | minute i must be between 0 and 59                                 | IllegalArgument | 1344        |
 | color id i must be 0, 1, or 2                                     | IllegalArgument | 75          |
-| character 'c' in string 1 must be a lowercase english letter      | IllegalArgument | 2840        |     
+| character 'c' in string 1 must be a lowercase english letter      | IllegalArgument | 2840        |
+| integer i must be greater than or equal to 1                      | IllegalArgument | 1846        |
