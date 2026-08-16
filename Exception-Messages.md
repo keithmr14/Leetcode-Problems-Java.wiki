@@ -31,3 +31,4 @@
 | integer i must be greater than or equal to 1                      | IllegalArgument | 1846        |
 | target i must be between 1 and n of i                             | IllegalArgument | 1441        |
 | target i at index i breaks strictly increasing sequence           | IllegalArgument | 1441        |
+| k of i must be greater than or equal to 1                         | IllegalArgument | 3689        |
