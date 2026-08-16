@@ -14,7 +14,7 @@
 | range is invalid                                                  |                 |             |
 | left node not found                                               |                 |             |
 | right node not found                                              |                 |             |
-| n of i must be greater than or equal to 1                         | IllegalArgument | 19          |
+| n of i must be greater than or equal to 1                         | IllegalArgument | 19, 1441    |
 | n of i must be between 1 and list length i                        | IllegalArgument | 19          |
 | character 'c' must be a lowercase english letter, *, #, or %      | IllegalArgument | 3612        |
 | both arrays must be of equal length                               | IllegalArgument | 2657        |
@@ -29,3 +29,5 @@
 | color id i must be 0, 1, or 2                                     | IllegalArgument | 75          |
 | character 'c' in string 1 must be a lowercase english letter      | IllegalArgument | 2840        |
 | integer i must be greater than or equal to 1                      | IllegalArgument | 1846        |
+| target i must be between 1 and n of i                             | IllegalArgument | 1441        |
+| target i at index i breaks strictly increasing sequence           | IllegalArgument | 1441        |
