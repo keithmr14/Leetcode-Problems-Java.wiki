@@ -19,7 +19,7 @@
 | character 'c' must be a lowercase english letter, *, #, or %      | IllegalArgument | 3612        |
 | both arrays must be of equal length                               | IllegalArgument | 2657        |
 | array mustn't be empty                                            | IllegalArgument | 2657        |
-| integer i in array 1 must be between 1 and n (array's length)     | IllegalArgument | 2657        |
+| integer i in array 1 must be between 1 and array's length of i    | IllegalArgument | 2657        |
 | integer i must appear only once in array 1                        | IllegalArgument | 2657        |
 | both arrays must be non-increasing                                | IllegalArgument | 1855        |
 | integer i must be greater than 0 and less than 4000               | IllegalArgument | 12          |
