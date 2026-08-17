@@ -10,10 +10,11 @@
 | operator at index i doesn't have enough operands to work with     | IllegalState    | 150         |
 | exception from  i + i due to e.getMessage()                       | Arithmetic      | 150         |
 | token 'c' must be an integer, +, -, *, or /                       | NumberFormat    | 150         |
-| list mustn't be empty                                             | IllegalArgument | 92          |
+| list mustn't be empty                                             | IllegalArgument | 92, 2130    |
 | left and right must be greater than or equal to 1                 | IllegalArgument | 92          |
 | left i must be less than or equal to right i                      | IllegalArgument | 92          |
 | left i mustn't be greater than list length i                      | IllegalArgument | 92          |
+| right i mustn't be greater than list length i                     | IllegalArgument | 92          |
 | n of i must be greater than or equal to 1                         | IllegalArgument | 19, 1441    |
 | n of i must be between 1 and list length i                        | IllegalArgument | 19          |
 | character 'c' must be a lowercase english letter, *, #, or %      | IllegalArgument | 3612        |
@@ -32,3 +33,5 @@
 | target i must be between 1 and n of i                             | IllegalArgument | 1441        |
 | target i at index i breaks strictly increasing sequence           | IllegalArgument | 1441        |
 | k of i must be greater than or equal to 1                         | IllegalArgument | 3689        |
+| list length must be even                                          | IllegalArgument | 2130        |
+| exception from i + i due to integer overflow                      | Arithmetic      | 2130        |
