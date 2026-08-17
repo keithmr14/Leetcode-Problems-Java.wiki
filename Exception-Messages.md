@@ -10,10 +10,10 @@
 | operator at index i doesn't have enough operands to work with     | IllegalState    | 150         |
 | exception from  i + i due to e.getMessage()                       | Arithmetic      | 150         |
 | token 'c' must be an integer, +, -, *, or /                       | NumberFormat    | 150         |
-| list is empty                                                     |                 |             |
-| range is invalid                                                  |                 |             |
-| left node not found                                               |                 |             |
-| right node not found                                              |                 |             |
+| list mustn't be empty                                             | IllegalArgument | 92          |
+| left and right must be greater than or equal to 1                 | IllegalArgument | 92          |
+| left i must be less than or equal to right i                      | IllegalArgument | 92          |
+| left i mustn't be greater than list length i                      | IllegalArgument | 92          |
 | n of i must be greater than or equal to 1                         | IllegalArgument | 19, 1441    |
 | n of i must be between 1 and list length i                        | IllegalArgument | 19          |
 | character 'c' must be a lowercase english letter, *, #, or %      | IllegalArgument | 3612        |
