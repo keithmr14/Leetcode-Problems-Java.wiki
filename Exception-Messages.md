@@ -7,7 +7,7 @@
 | matrix row mustn't be empty                                       | IllegalArgument | 1861, 73, 48 |
 | matrix must have the same row lengths                             | IllegalArgument | 1861, 73, 48 |
 | character 'c' at index (i, j) must be ., *, or #                  | IllegalArgument | 1861         |
-| operator at index i doesn't have enough operands to work with     | IllegalState    | 150          |
+| operator at index i doesn't have enough operands to work with     | IllegalState    | 150, 682     |
 | exception from  i + i due to e.getMessage()                       | Arithmetic      | 150          |
 | token 'c' must be an integer, +, -, *, or /                       | NumberFormat    | 150          |
 | list mustn't be empty                                             | IllegalArgument | 92, 2130     | 
@@ -34,4 +34,6 @@
 | target i at index i breaks strictly increasing sequence           | IllegalArgument | 1441         |
 | k of i must be greater than or equal to 1                         | IllegalArgument | 3689         |
 | list length must be even                                          | IllegalArgument | 2130         |
-| exception from i + i due to integer overflow                      | Arithmetic      | 2130         |
+| exception from i + i due to integer overflow                      | Arithmetic      | 2130, 682    |
+| exception from i * 2 due to an integer overflow                   | Arithmetic      | 682          |
+| operation 'c' must be an integer, +, D, or C                      | NumberFormat    | 682          |
