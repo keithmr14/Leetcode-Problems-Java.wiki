@@ -1,41 +1,41 @@
-| Exception Messages                                                 | Exception Type  | Leetcode ID  |
-|--------------------------------------------------------------------|-----------------|--------------|
-| character 'c' must be an english letter                            | IllegalArgument | 3121         |
-| right shift i must be greater than or equal to 0                   | IllegalArgument | 61           | 
-| n of i must be between 1 and Integer.MAX_VALUE - 1                 | IllegalArgument | 788          |
-| matrix mustn't be empty                                            | IllegalArgument | 1861, 73, 48 |
-| matrix row mustn't be empty                                        | IllegalArgument | 1861, 73, 48 |
-| matrix must have the same row lengths                              | IllegalArgument | 1861, 73, 48 |
-| character 'c' at index (i, j) must be ., *, or #                   | IllegalArgument | 1861         |
-| operator at index i doesn't have enough operands to work with      | IllegalState    | 150, 682     |
-| exception from  i + i due to e.getMessage()                        | Arithmetic      | 150          |
-| token 'c' must be an integer, +, -, *, or /                        | NumberFormat    | 150          |
-| list mustn't be empty                                              | IllegalArgument | 92, 2130     | 
-| left and right must be greater than or equal to 1                  | IllegalArgument | 92           |
-| left i must be less than or equal to right i                       | IllegalArgument | 92           |
-| left i mustn't be greater than list length i                       | IllegalArgument | 92           |
-| right i mustn't be greater than list length i                      | IllegalArgument | 92           |
-| n of i must be greater than or equal to 1                          | IllegalArgument | 19, 1441     |
-| n of i must be between 1 and list length i                         | IllegalArgument | 19           |
-| character 'c' must be a lowercase english letter, *, #, or %       | IllegalArgument | 3612         |
-| both arrays must be of equal length                                | IllegalArgument | 2657         |
-| array mustn't be empty                                             | IllegalArgument | 2657         |
-| integer i in array 1 must be between 1 and array's length of i     | IllegalArgument | 2657         |
-| integer i must appear only once in array 1                         | IllegalArgument | 2657         |
-| both arrays must be non-increasing                                 | IllegalArgument | 1855         |
-| integer i must be greater than 0 and less than 4000                | IllegalArgument | 12           |
-| mass i must be greater than or equal to 1                          | IllegalArgument | 2126         |
-| hour i must be between 1 and 12                                    | IllegalArgument | 1344         |
-| minute i must be between 0 and 59                                  | IllegalArgument | 1344         |
-| color id i must be 0, 1, or 2                                      | IllegalArgument | 75           |
-| character 'c' in string 1 must be a lowercase english letter       | IllegalArgument | 2840         |
-| integer i must be greater than or equal to 1                       | IllegalArgument | 1846         |
-| target i must be between 1 and n of i                              | IllegalArgument | 1441         |
-| target i at index i breaks strictly increasing sequence            | IllegalArgument | 1441         |
-| k of i must be greater than or equal to 1                          | IllegalArgument | 3689         |
-| list length must be even                                           | IllegalArgument | 2130         |
-| exception from i + i due to integer overflow                       | Arithmetic      | 2130, 682    |
-| exception from i * 2 due to an integer overflow                    | Arithmetic      | 682          |
-| operation 'c' must be an integer, +, D, or C                       | NumberFormat    | 682          |
-| exception from i + i due to integer overflow at sum of all scores  | Arithmetic      | 682          |
-| exception from current altitude i + gain i due to integer overflow | Arithmetic      | 1732         |
+| Exception Messages                                                            | Exception Type  | Leetcode ID  |
+|-------------------------------------------------------------------------------|-----------------|--------------|
+| character 'c' must be an english letter                                       | IllegalArgument | 3121         |
+| right shift i must be greater than or equal to 0                              | IllegalArgument | 61           | 
+| n of i must be between 1 and Integer.MAX_VALUE - 1                            | IllegalArgument | 788          |
+| matrix mustn't be empty                                                       | IllegalArgument | 1861, 73, 48 |
+| matrix row mustn't be empty                                                   | IllegalArgument | 1861, 73, 48 |
+| matrix must have the same row lengths                                         | IllegalArgument | 1861, 73, 48 |
+| character 'c' at index (i, j) must be ., *, or #                              | IllegalArgument | 1861         |
+| operator at index i doesn't have enough operands to work with                 | IllegalState    | 150, 682     |
+| exception from  i + i due to e.getMessage()                                   | Arithmetic      | 150          |
+| token 'c' must be an integer, +, -, *, or /                                   | NumberFormat    | 150          |
+| list mustn't be empty                                                         | IllegalArgument | 92, 2130     | 
+| left and right must be greater than or equal to 1                             | IllegalArgument | 92           |
+| left i must be less than or equal to right i                                  | IllegalArgument | 92           |
+| left i mustn't be greater than list length i                                  | IllegalArgument | 92           |
+| right i mustn't be greater than list length i                                 | IllegalArgument | 92           |
+| n of i must be greater than or equal to 1                                     | IllegalArgument | 19, 1441     |
+| n of i must be between 1 and list length i                                    | IllegalArgument | 19           |
+| character 'c' must be a lowercase english letter, *, #, or %                  | IllegalArgument | 3612         |
+| both arrays must be of equal length                                           | IllegalArgument | 2657         |
+| array mustn't be empty                                                        | IllegalArgument | 2657         |
+| integer i in array 1 must be between 1 and array's length of i                | IllegalArgument | 2657         |
+| integer i must appear only once in array 1                                    | IllegalArgument | 2657         |
+| both arrays must be non-increasing                                            | IllegalArgument | 1855         |
+| integer i must be greater than 0 and less than 4000                           | IllegalArgument | 12           |
+| mass i must be greater than or equal to 1                                     | IllegalArgument | 2126         |
+| hour i must be between 1 and 12                                               | IllegalArgument | 1344         |
+| minute i must be between 0 and 59                                             | IllegalArgument | 1344         |
+| color id i must be 0, 1, or 2                                                 | IllegalArgument | 75           |
+| character 'c' in string 1 must be a lowercase english letter                  | IllegalArgument | 2840         |
+| integer i must be greater than or equal to 1                                  | IllegalArgument | 1846         |
+| target i must be between 1 and n of i                                         | IllegalArgument | 1441         |
+| target i at index i breaks strictly increasing sequence                       | IllegalArgument | 1441         |
+| k of i must be greater than or equal to 1                                     | IllegalArgument | 3689         |
+| list length must be even                                                      | IllegalArgument | 2130         |
+| exception from i + i due to integer overflow at index i                       | Arithmetic      | 2130, 682    |
+| exception from i * 2 due to an integer overflow at index i                    | Arithmetic      | 682          |
+| operation 'c' must be an integer, +, D, or C                                  | NumberFormat    | 682          |
+| exception from i + i due to integer overflow at sum of all scores             | Arithmetic      | 682          |
+| exception from current altitude i + gain i due to integer overflow at index i | Arithmetic      | 1732         |
