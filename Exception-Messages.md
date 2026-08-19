@@ -20,17 +20,18 @@
 | character 'c' at index i must be a lowercase english letter, *, #, or %       | IllegalArgument | 3612         |
 | both arrays must be of equal length                                           | IllegalArgument | 2657         |
 | array mustn't be empty                                                        | IllegalArgument | 2657         |
-| integer i in array 1 must be between 1 and array's length of i                | IllegalArgument | 2657         |
+| integer i at index i of array 1 must be between 1 and array's length of i     | IllegalArgument | 2657         |
 | integer i must appear only once in array 1                                    | IllegalArgument | 2657         |
 | both arrays must be non-increasing                                            | IllegalArgument | 1855         |
 | integer i must be greater than 0 and less than 4000                           | IllegalArgument | 12           |
-| mass i must be greater than or equal to 1                                     | IllegalArgument | 2126         |
+| planet mass i must be greater than or equal to 1                              | IllegalArgument | 2126         |
+| asteroid mass i at index i must be greater than or equal to 1                 | IllegalArgument | 2126         |
 | hour i must be between 1 and 12                                               | IllegalArgument | 1344         |
 | minute i must be between 0 and 59                                             | IllegalArgument | 1344         |
-| color id i must be 0, 1, or 2                                                 | IllegalArgument | 75           |
+| color id i at index i must be 0, 1, or 2                                      | IllegalArgument | 75           |
 | character 'c' in string 1 must be a lowercase english letter                  | IllegalArgument | 2840         |
 | integer i must be greater than or equal to 1                                  | IllegalArgument | 1846         |
-| target i must be between 1 and n of i                                         | IllegalArgument | 1441         |
+| target i at index i must be between 1 and n of i                              | IllegalArgument | 1441         |
 | target i at index i breaks strictly increasing sequence                       | IllegalArgument | 1441         |
 | k of i must be greater than or equal to 1                                     | IllegalArgument | 3689         |
 | list length must be even                                                      | IllegalArgument | 2130         |
