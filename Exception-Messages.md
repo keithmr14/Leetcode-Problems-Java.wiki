@@ -41,3 +41,5 @@
 | operation 'c' at index i must be an integer, +, D, or C                       | NumberFormat    | 682          |
 | exception from i + i due to integer overflow at sum of all scores             | Arithmetic      | 682          |
 | exception from current altitude i + gain i due to integer overflow at index i | Arithmetic      | 1732         |
+| integer i at index i must be greater than or equal to 1                       | IllegalArgument | 2574         |
+| exception from left sum i + i due to integer overflow at index i              | Arithmetic      | 2574         |
