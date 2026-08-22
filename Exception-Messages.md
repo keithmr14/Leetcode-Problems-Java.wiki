@@ -47,4 +47,4 @@
 | words array mustn't be empty                                                  | IllegalArgument | 3838         |
 | weight i at index i must be greater than or equal to 1                        | IllegalArgument | 3838         |
 | character 'c' at word "w" must be a lowercase english letter                  | IllegalArgument | 3838         |
-| exception from weight sum i + i due to integer overflow at word "w"           | IllegalArgument | 3838         |      
+| exception from weight sum i + i due to integer overflow at word "w"           | Arithmetic      | 3838         |      
