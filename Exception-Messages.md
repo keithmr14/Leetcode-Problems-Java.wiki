@@ -43,8 +43,9 @@
 | exception from current altitude i + gain i due to integer overflow at index i | Arithmetic      | 1732         |
 | integer i at index i must be greater than or equal to 1                       | IllegalArgument | 2574         |
 | exception from left sum i + i due to integer overflow at index i              | Arithmetic      | 2574         |
-| weights array length i must be 26                                             | IllegalArgument | 3838         |
+| weights array length must be 26                                               | IllegalArgument | 3838         |
 | words array mustn't be empty                                                  | IllegalArgument | 3838         |
 | weight i at index i must be greater than or equal to 1                        | IllegalArgument | 3838         |
-| character 'c' at word "w" must be a lowercase english letter                  | IllegalArgument | 3838         |
-| exception from weight sum i + i due to integer overflow at word "w"           | Arithmetic      | 3838         |      
+| character 'c' at word "s" must be a lowercase english letter                  | IllegalArgument | 3838         |
+| exception from weight sum i + i due to integer overflow at word "s"           | Arithmetic      | 3838         |      
+| both strings must have a length of 4                                          | IllegalArgument | 2839         |
