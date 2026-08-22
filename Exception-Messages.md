@@ -1,6 +1,6 @@
 | Exception Messages                                                            | Exception Type  | Leetcode ID  |
 |-------------------------------------------------------------------------------|-----------------|--------------|
-| character 'c' at index i must be an english letter                            | IllegalArgument | 3121         |
+| character 'c' must be an english letter                                       | IllegalArgument | 3121         |
 | right shift i must be greater than or equal to 0                              | IllegalArgument | 61           | 
 | n of i must be between 1 and Integer.MAX_VALUE - 1                            | IllegalArgument | 788          |
 | matrix mustn't be empty                                                       | IllegalArgument | 1861, 73, 48 |
@@ -17,7 +17,7 @@
 | right i mustn't be greater than list length i                                 | IllegalArgument | 92           |
 | n of i must be greater than or equal to 1                                     | IllegalArgument | 19, 1441     |
 | n of i must be between 1 and list length i                                    | IllegalArgument | 19           |
-| character 'c' at index i must be a lowercase english letter, *, #, or %       | IllegalArgument | 3612         |
+| character 'c' must be a lowercase english letter, *, #, or %                  | IllegalArgument | 3612         |
 | both arrays must be of equal length                                           | IllegalArgument | 2657         |
 | array mustn't be empty                                                        | IllegalArgument | 2657         |
 | integer i at index i of array 1 must be between 1 and array's length of i     | IllegalArgument | 2657         |
@@ -43,3 +43,8 @@
 | exception from current altitude i + gain i due to integer overflow at index i | Arithmetic      | 1732         |
 | integer i at index i must be greater than or equal to 1                       | IllegalArgument | 2574         |
 | exception from left sum i + i due to integer overflow at index i              | Arithmetic      | 2574         |
+| weights array length i must be 26                                             | IllegalArgument | 3838         |
+| words array mustn't be empty                                                  | IllegalArgument | 3838         |
+| weight i at index i must be greater than or equal to 1                        | IllegalArgument | 3838         |
+| character 'c' at word "w" must be a lowercase english letter                  | IllegalArgument | 3838         |
+| exception from weight sum i + i due to integer overflow at word "w"           | IllegalArgument | 3838         |      
