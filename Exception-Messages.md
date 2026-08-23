@@ -50,3 +50,4 @@
 | exception from weight sum i + i due to integer overflow at word "s"           | Arithmetic      | 3838         |      
 | both strings must have a length of 4                                          | IllegalArgument | 2839         |
 | start index i must be greater than or equal to 0 and less than words array length i | IllegalArgument | 2515         |
+| array length i must be less than 1,073,741,824                                | IllegalArgument | 1929         |
