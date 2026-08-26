@@ -52,3 +52,4 @@
 | start index i must be greater than or equal to 0 and less than words array length i | IllegalArgument | 2515         |
 | array length i must be less than 1,073,741,824                                | IllegalArgument | 1929         |
 | character 'c' must be L, R, or _                                              | IllegalArgument | 2833         |
+| array must be non-decreasing                                                  | IllegalArgument | 35           |
