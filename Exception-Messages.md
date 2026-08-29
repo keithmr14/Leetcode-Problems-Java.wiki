@@ -34,7 +34,7 @@
 | target i at index i breaks strictly increasing sequence                       | IllegalArgument | 1441         |
 | k of i mustn't be less than 1                                                 | IllegalArgument | 3689         |
 | list length must be even                                                      | IllegalArgument | 2130         |
-| exception from i + i due to integer overflow                                  | Arithmetic      | 2130         |
+| exception from i + i due to integer overflow                                  | Arithmetic      | 2130, 2144   |
 | exception from i + i due to integer overflow at index i                       | Arithmetic      | 682          |
 | exception from i * 2 due to an integer overflow at index i                    | Arithmetic      | 682          |
 | operation 'c' at index i must be an integer, +, D, or C                       | NumberFormat    | 682          |
