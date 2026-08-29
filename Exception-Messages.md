@@ -57,4 +57,4 @@
 | array 1's length i must equal m + n                                           | IllegalArgument | 88           |
 | both lists must be non-decreasing                                             | IllegalArgument | 21           |
 | both arrays must be non-decreasing                                            | IllegalArgument | 2540         |
-| integer i mustn't be less than 0                                              | IllegalArgument | 3300         |
+| integer i at index i mustn't be less than 0                                   | IllegalArgument | 3300         |
