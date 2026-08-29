@@ -52,3 +52,6 @@
 | array length i must be less than 1,073,741,824                                | IllegalArgument | 1929         |
 | character 'c' must be L, R, or _                                              | IllegalArgument | 2833         |
 | array must be non-decreasing                                                  | IllegalArgument | 35           |
+| m and n mustn't be less than 0                                                | IllegalArgument | 88           |
+| n of i must equal array 2's length i                                          | IllegalArgument | 88           |
+| array 1's length i must equal m + n                                           | IllegalArgument | 88           |
