@@ -55,3 +55,4 @@
 | m and n mustn't be less than 0                                                | IllegalArgument | 88           |
 | n of i must equal array 2's length i                                          | IllegalArgument | 88           |
 | array 1's length i must equal m + n                                           | IllegalArgument | 88           |
+| both lists must be non-decreasing                                             | IllegalArgument | 21           |
