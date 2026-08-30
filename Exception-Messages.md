@@ -10,7 +10,7 @@
 | operator 'c' at index i doesn't have enough operands to work with             | IllegalState    | 150, 682     |
 | exception from  i + i due to e.getMessage() at index i                        | Arithmetic      | 150          |
 | token 'c' at index i must be an integer, +, -, *, or /                        | NumberFormat    | 150          |
-| list mustn't be empty                                                         | IllegalArgument | 92, 2130     | 
+| list mustn't be empty                                                         | IllegalArgument | 92, 2130, 234 |
 | left and right mustn't be less than 1                                         | IllegalArgument | 92           |
 | left i mustn't be greater than right i                                        | IllegalArgument | 92           |
 | left i mustn't be greater than list length i                                  | IllegalArgument | 92           |
