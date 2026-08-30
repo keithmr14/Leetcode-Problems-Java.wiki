@@ -59,3 +59,4 @@
 | both arrays must be non-decreasing                                            | IllegalArgument | 2540         |
 | integer i at index i mustn't be less than 0                                   | IllegalArgument | 3300         |
 | integer i mustn't be less than 0                                              | IllegalArgument | 3783         |
+| integer i at index i mustn't be less than 1                                   | IllegalArgument | 448          |
