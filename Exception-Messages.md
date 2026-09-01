@@ -28,7 +28,7 @@
 | hour i must be between 1 and 12                                               | IllegalArgument | 1344         |
 | minute i must be between 0 and 59                                             | IllegalArgument | 1344         |
 | color id i at index i must be 0, 1, or 2                                      | IllegalArgument | 75           |
-| character 'c' in string 1 must be a lowercase english letter                  | IllegalArgument | 2840         |
+| character 'c' in string "s" must be a lowercase english letter                | IllegalArgument | 2840         |
 | integer i mustn't be less than 1                                              | IllegalArgument | 1846         |
 | target i at index i must be between 1 and n of i                              | IllegalArgument | 1441         |
 | target i at index i breaks strictly increasing sequence                       | IllegalArgument | 1441         |
@@ -60,3 +60,4 @@
 | integer i at index i mustn't be less than 0                                   | IllegalArgument | 3300         |
 | integer i mustn't be less than 0                                              | IllegalArgument | 3783         |
 | integer i at index i mustn't be less than 1                                   | IllegalArgument | 448          |
+| character 'c' must be a parenthesis                                           | IllegalArgument | 20           |
