@@ -18,7 +18,7 @@
 | n of i must be between 1 and list length i                                    | IllegalArgument | 19           |
 | character 'c' must be a lowercase english letter, *, #, or %                  | IllegalArgument | 3612         |
 | both arrays must be of equal length                                           | IllegalArgument | 2657         |
-| array mustn't be empty                                                        | IllegalArgument | 2657         |
+| array mustn't be empty                                                        | IllegalArgument | 2657, 66     |
 | integer i at index i of array 1 must be between 1 and array's length of i     | IllegalArgument | 2657         |
 | integer i must appear only once in array 1                                    | IllegalArgument | 2657         |
 | both arrays must be non-increasing                                            | IllegalArgument | 1855         |
@@ -61,3 +61,4 @@
 | integer i mustn't be less than 0                                              | IllegalArgument | 3783         |
 | integer i at index i mustn't be less than 1                                   | IllegalArgument | 448          |
 | character 'c' must be a parenthesis                                           | IllegalArgument | 20           |
+| integer i at index i must be between 0 and 9                                  | IllegalArgument | 66           |
