@@ -62,3 +62,4 @@
 | integer i at index i mustn't be less than 1                                   | IllegalArgument | 448          |
 | character 'c' must be a parenthesis                                           | IllegalArgument | 20           |
 | integer i at index i must be between 0 and 9                                  | IllegalArgument | 66           |
+| list must be non-decreasing                                                   | IllegalArgument | 83           |
