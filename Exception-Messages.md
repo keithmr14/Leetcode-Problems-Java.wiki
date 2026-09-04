@@ -63,3 +63,5 @@
 | character 'c' must be a parenthesis                                           | IllegalArgument | 20           |
 | integer i at index i must be between 0 and 9                                  | IllegalArgument | 66           |
 | list must be non-decreasing                                                   | IllegalArgument | 83           |
+| integer elements mustn't be less than 0                                       | IllegalArgument | 2553         |
+| list size exceeded maximum size of 1000                                       | IllegalArgument | 2553         |
