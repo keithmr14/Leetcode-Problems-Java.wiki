@@ -65,3 +65,6 @@
 | list must be non-decreasing                                                   | IllegalArgument | 83           |
 | integer elements mustn't be less than 0                                       | IllegalArgument | 2553         |
 | result array length exceeded maximum size of 10,000,000                       | IllegalState    | 2553         |
+| array length mustn't be less than 2                                           | IllegalArgument | 645          |
+| integer elements must be between 1 and array's length                         | IllegalArgument | 645          |
+| array must have 1 duplicate and 1 missing                                     | IllegalArgument | 645          |
