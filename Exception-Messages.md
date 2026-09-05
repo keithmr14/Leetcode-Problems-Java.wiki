@@ -68,3 +68,4 @@
 | array length mustn't be less than 2                                           | IllegalArgument | 645          |
 | integer elements must be between 1 and array's length                         | IllegalArgument | 645          |
 | array must have 1 duplicate and 1 missing                                     | IllegalArgument | 645          |
+| n of i * 2 must be equal to array length i                                    | IllegalArgument | 1470         |
