@@ -14,7 +14,6 @@
 | left and right mustn't be less than 1                                         | IllegalArgument | 92           |
 | left i mustn't be greater than right i                                        | IllegalArgument | 92           |
 | left i mustn't be greater than list length i                                  | IllegalArgument | 92           |
-| n of i must be greater than or equal to 1                                     | IllegalArgument | 19, 1441     |
 | n of i must be between 1 and list length i                                    | IllegalArgument | 19           |
 | character 'c' must be a lowercase english letter, *, #, or %                  | IllegalArgument | 3612         |
 | both arrays must be of equal length                                           | IllegalArgument | 2657         |
@@ -71,6 +70,6 @@
 | n of i * 2 must be equal to array length i                                    | IllegalArgument | 1470         |
 | stop playing with integer max/min values                                      | Arithmetic      | 1            |
 | k of i must be greater than 0                                                 | IllegalArgument | 25           |
-| n of i must be greater than 0                                                 | IllegalArgument | 3870, 3871   |
+| n of i must be greater than 0                                                 | IllegalArgument | 19, 1441, 3870, 3871   |
 | number of commas exceeded Integer.MAX_VALUE                                   | Arithemetic     | 3870         |
 | number of commas exceeded Long.MAX_VALUE                                      | Arithemetic     | 3871         |
