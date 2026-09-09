@@ -71,3 +71,5 @@
 | n of i * 2 must be equal to array length i                                    | IllegalArgument | 1470         |
 | stop playing with integer max/min values                                      | Arithmetic      | 1            |
 | k of i must be greater than 0                                                 | IllegalArgument | 25           |
+| n of i must be greater than 0                                                 | IllegalArgument | 3871         |
+| number of commas exceeded Long.MAX_VALUE                                      | Arithemetic     | 3871         |
