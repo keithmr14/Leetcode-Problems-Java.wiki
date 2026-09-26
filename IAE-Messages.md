@@ -14,7 +14,7 @@
 | n of i must be between 1 and list length i                                    | 19           |
 | character 'c' must be a lowercase english letter, *, #, or %                  | 3612         |
 | both arrays must be of equal length                                           | 2657         |
-| array mustn't be empty                                                        | 2657, 66     |
+| array mustn't be empty                                                        | 2657, 66, 169 |
 | integer i at index i of array 1 must be between 1 and array's length of i     | 2657         |
 | integer i must appear only once in array 1                                    | 2657         |
 | both arrays must be non-increasing                                            | 1855         |
@@ -58,3 +58,4 @@
 | n of i * 2 must be equal to array length i                                    | 1470         |
 | k of i must be greater than 0                                                 | 25           |
 | n of i must be greater than 0                                                 | 19, 1441, 3870, 3871 |
+| there are no majority element in the array                                    | 169          |
