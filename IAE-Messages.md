@@ -1,7 +1,7 @@
 | Illegal Argument Exception Messages                                           | Leetcode ID  |
 |-------------------------------------------------------------------------------|--------------|
 | character 'c' must be an english letter                                       | 3121, 3120   |
-| right shift i mustn't be less than 0                                          | 61           | 
+| right shift i mustn't be less than 0                                          | 61, 189      | 
 | n of i must be between 1 and Integer.MAX_VALUE - 1                            | 788          |
 | matrix mustn't be empty                                                       | 1861, 73, 48 |
 | matrix row at index 0 mustn't be empty                                        | 1861, 73, 48 |
