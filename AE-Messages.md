@@ -11,3 +11,4 @@
 | stop playing with integer max/min values                                      | 1            |
 | number of commas exceeded Integer.MAX_VALUE                                   | 3870         |
 | number of commas exceeded Long.MAX_VALUE                                      | 3871         |
+| exception from i - i due to integer overflow at index i                       | 121          |
