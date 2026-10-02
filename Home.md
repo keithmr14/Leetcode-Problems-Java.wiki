@@ -1,6 +1,6 @@
 ### Welcome to the LeetCode Data Validation Wiki
 
-This Wiki serves as the central documentation for the exception handling and data validation rules applied throughout the `Leetcode_Problems_Java` repository. 
+This Wiki serves as the central documentation for the exception handling and data validation rules applied throughout the `Leetcode-Problems-Java` repository. 
 
 While LeetCode platforms typically guarantee that constraints will be met during testing, this project enforces those constraints at the code level to simulate robust, production-ready software engineering. If an input violates a problem's constraints (e.g., integer overflows, invalid string formats, or unsorted inputs), the program safely aborts and throws a specific exception.
 
