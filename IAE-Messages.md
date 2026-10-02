@@ -46,7 +46,7 @@
 | both lists must be non-decreasing                                             | 21           |
 | both arrays must be non-decreasing                                            | 2540         |
 | integer i at index i mustn't be less than 0                                   | 3300         |
-| integer i mustn't be less than 0                                              | 3783         |
+| integer i mustn't be less than 0                                              | 3783, 55     |
 | integer i at index i mustn't be less than 1                                   | 448          |
 | character 'c' must be a parenthesis                                           | 20           |
 | integer i at index i must be between 0 and 9                                  | 66           |
