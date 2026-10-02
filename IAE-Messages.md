@@ -25,7 +25,7 @@
 | minute i must be between 0 and 59                                             | 1344         |
 | color id i at index i must be 0, 1, or 2                                      | 75           |
 | character 'c' in string "s" must be a lowercase english letter                | 2840         |
-| integer i mustn't be less than 1                                              | 1846         |
+| integer elements must be positive                                             | 1846         |
 | target i at index i must be between 1 and n of i                              | 1441         |
 | target i at index i breaks strictly increasing sequence                       | 1441         |
 | k of i mustn't be less than 1                                                 | 3689         |
@@ -51,7 +51,7 @@
 | character 'c' must be a parenthesis                                           | 20           |
 | integer i at index i must be between 0 and 9                                  | 66           |
 | list must be non-decreasing                                                   | 83           |
-| integer elements mustn't be less than 0                                       | 2553         |
+| integer elements mustn't be negative                                          | 2553         |
 | array length mustn't be less than 2                                           | 645          |
 | integer elements must be between 1 and array's length                         | 645          |
 | array must have 1 duplicate and 1 missing                                     | 645          |
