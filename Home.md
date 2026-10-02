@@ -1,4 +1,4 @@
-# Welcome to the LeetCode Data Validation Wiki
+### Welcome to the LeetCode Data Validation Wiki
 
 This Wiki serves as the central documentation for the exception handling and data validation rules applied throughout the `Leetcode_Problems_Java` repository. 
 
